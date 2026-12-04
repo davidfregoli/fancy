@@ -1,0 +1,4 @@
+#include <windows.h>
+1 RT_MANIFEST "fancy.manifest"
+101 ICON "fancy.ico"
+102 ICON "fancy-shortcut.ico"

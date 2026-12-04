@@ -1,0 +1,45 @@
+PawnIO LpcIO module
+------------------
+Copyright (C) 2023 namazso <admin@namazso.eu>
+License: LGPL-2.1-or-later; full text in pawnio/COPYING.
+Unmodified signed binary: PawnIO.Modules release 0.2.11.
+https://github.com/namazso/PawnIO.Modules/releases/tag/0.2.11
+Source commit: 7345a80ec8e603ea46b71896044bea90ef77f19f
+Corresponding LpcIO.p and its include files: pawnio/source/.
+Build/signing information: https://github.com/namazso/PawnIO.Modules/wiki
+SHA-256 (LpcIO.bin): b3896a1cab0d808fca31fe2ebcae045d59dac690da87b17c858bb8da357eb45e
+The binary was obtained from the LibreHardwareMonitor resource tree below,
+whose Resources/PawnIo/README identifies it as the official 0.2.11 module.
+The module is a separate replaceable file, not embedded into Fancy.
+
+LibreHardwareMonitor protocol reference / adapted hardware backend
+------------------------------------------------------------------
+License: MPL-2.0, full text in MPL-2.0.txt.
+Copyright (C) LibreHardwareMonitor and Contributors.
+Partial Copyright (C) Michael Moller and Contributors.
+https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+Commit: 2808d80564b6761e1b01f42fabfd966ed695fcbc
+Files consulted/adapted: LibreHardwareMonitorLib/PawnIo/PawnIo.cs,
+Hardware/Motherboard/Lpc/{LpcIO,LpcPort,Nct677X}.cs and SuperIOHardware.cs.
+Fancy's src/hardware.c is provided under MPL-2.0. Its source is included in
+this repository. No LibreHardwareMonitor binary is distributed or loaded.
+
+PawnIO driver (installed separately; not redistributed here)
+-----------------------------------------------------------
+https://github.com/namazso/PawnIO
+License: GPL-2.0. Fancy uses the driver's user/kernel interface. The existing
+signed driver must remain installed; neither its code nor PawnIOLib.dll is
+linked into Fancy. No driver package is installed or changed by this project.
+
+AutoHotkey_H interpreter DLL
+----------------------------
+Copyright (C) 2003-2009 Chris Mallett, and AutoHotkey and AutoHotkey_H contributors.
+License: GPL-2.0-or-later; full text in autohotkey_h/COPYING.
+Unmodified binary: autohotkey_h/AutoHotkey64.dll from AutoHotkey_H release v2.0.25.
+https://github.com/thqby/AutoHotkey_H/releases/tag/v2.0.25
+Source commit: fb9e48c3d326adebcfe080d1a4f9226045b51c4f
+SHA-256 (v2.0.25.7z, matching the release's published digest):
+07dfd5c8b1fecb6ff0198b1045c97ee3697ce7819bfaab8d6c946379f67f1c76
+SHA-256 (AutoHotkey64.dll): 1f36ee7d22fd5aa96441b88159b7d9bb505e972c4e9a864565b984524cafb229
+The DLL is unsigned. Fancy loads it at run time and links none of its code; the
+corresponding source is at the commit above.

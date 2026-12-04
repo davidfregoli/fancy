@@ -1,0 +1,6 @@
+/build*/
+/dist/
+*.log
+tools/asus-probe.json
+
+/switch-server/build/
